@@ -1,11 +1,11 @@
 # Ecommerce-Analytics-Olist
 Data analytics portfolio project on Olist Brazilian e-commerce dataset :SQL Prophet, K-Means, Tableau
-# 🌐 CrossBorder Insight
+# CrossBorder Insight
 **End-to-end data analytics portfolio project | E-Commerce · SQL · Python · Tableau · AI Agent**
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 CrossBorder Insight is a full-stack data analytics project built on the [Olist Brazilian E-Commerce Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (~100K orders, 2016–2018). The project simulates a real-world analytics workflow for a cross-border e-commerce business, covering everything from raw data ingestion to AI-powered automated reporting.
 
@@ -13,7 +13,7 @@ This project was designed to demonstrate skills relevant to data analyst roles i
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 crossborder-insight/
@@ -22,20 +22,22 @@ crossborder-insight/
 │   └── raw/                        # 9 raw CSV files from Olist dataset
 │
 ├── output/
-│   ├── forecast.csv                # Prophet 6-month GMV forecast
+│   ├── forecast.csv
+│   ├── visualization.twb           # Tableau Story workbook               
 │   └── rfm_segments.csv            # K-Means RFM segmentation results
 │
-├── CrossBorder.ipynb               # Main analysis notebook (EDA → Modeling)
-├── xrossborder.sql                 # SQL queries (GMV, trends, retention)
-├── agent.py                        # AI Agent: Text-to-SQL + auto weekly report
-├── crossborder.db                  # SQLite database
-├── visualization.twb               # Tableau Story workbook
+├── notebook/
+│   └── CrossBorder.ipynb/          # Main analysis notebook (EDA → Modeling)
+│
+├── sql/
+│   └── xrossborder.sql/            # SQL queries (GMV, trends, retention)
+│
 └── README.md
 ```
 
 ---
 
-## 🔧 Tech Stack
+## Tech Stack
 
 | Layer | Tools |
 |---|---|
